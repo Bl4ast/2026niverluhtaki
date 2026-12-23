@@ -1,0 +1,20 @@
+.player{position:relative;isolation:isolate;overflow:hidden;width:100%;height:100%;background:#1c1230}
+.player video{display:block;width:100%;height:100%;object-fit:contain}
+.player svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.player button{background:none;border:0;color:#f6efdd;cursor:pointer;pointer-events:none}
+.player .central{position:absolute;left:50%;top:50%;translate:-50% -50%;width:46px;height:46px;padding:11px;border:1px solid #d6b15e;border-radius:50%;background:#3f2b6bd9;transition:opacity .3s}
+.player.tocando .central{opacity:0}
+.player.tocando:hover .central,.player .central:focus-visible{opacity:1}
+.controles{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:6px;padding:3px 7px;background:#2a1b47e6;color:#f6efdd}
+.controles button{flex:none;width:24px;height:24px;padding:4px}
+.trilho{flex:1;height:18px;cursor:pointer;pointer-events:none;touch-action:none;background:linear-gradient(#b7a0d8,#b7a0d8) center/100% 2px no-repeat}
+.trilho i{display:block;width:0;height:4px;margin-top:7px;background:#d6b15e;pointer-events:none}
+.tempo{font:11px var(--limpa);white-space:nowrap}
+.face.ativa .player button,.face.ativa .player .trilho{pointer-events:auto}
+.moldura .traco,.moldura::before,.moldura::after{pointer-events:none}
+.polaroid .player{aspect-ratio:1;height:auto}
+.polaroid .tempo,.adesivo .controles{display:none}
+.dentro .player,.raspe .player{flex:1;min-height:0}
+.capa .player{position:absolute;inset:0}
+.capa .player video{object-fit:cover}
+.player:fullscreen video{object-fit:contain}
