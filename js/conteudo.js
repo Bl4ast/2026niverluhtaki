@@ -1,7 +1,7 @@
 // Imagens ficam em assets/. O nome em cada campo deve ser igual ao do arquivo.
 // TRAVA DE ANIVERSÁRIO (usa o relógio do aparelho de quem abrir)
 const TRAVA = {
-  travaAtiva: false,                        // false = livro liberado, para editar e testar
+  travaAtiva: true,                        // false = livro liberado, para editar e testar
   dataLiberacao: "2026-12-23T00:00:00"
 };
 
